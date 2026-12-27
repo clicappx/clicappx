@@ -1,16 +1,28 @@
-## Hi there 👋
+# Luiz Cesar Costa Raymundo
 
-<!--
-**clicappx/clicappx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Economist in Brasília, Brazil. I work on financial modelling, energy regulation and data analysis, and I build software products that use AI.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Question it answers |
+|---|---|
+| [Engine maintenance cost model](https://github.com/clicappx/engine-mro-cost-model) | What should an engine shop charge for a repair visit, and how likely is it to lose money at that price? |
+| [Route commercial analytics](https://github.com/clicappx/route-commercial-analytics) | Why did airline revenue change, and which routes need action? |
+| [Supply chain performance](https://github.com/clicappx/supply-chain-performance) | Why is spend above budget, and which suppliers need attention? |
+| [Facilities project dashboard](https://github.com/clicappx/facilities-pmo-dashboard) | Which projects are late or over cost, and what will the portfolio cost at completion? |
+
+These four projects use synthetic data. Each README explains the method and how to run it.
+
+## Background
+
+- **Energy:** tariff regulation at ABRADEE, the Brazilian association of electricity distributors; financial models and wind project valuation as a consultant serving FURNAS.
+- **Public sector:** reports and dashboards at the Federal Senate; work at the Ministry of Cities.
+- **Products:** founder of CLICAPP, where I built apps with on-device speech recognition (Whisper) and face tracking (MediaPipe).
+
+**Tools:** Python, R, SQL, Power BI, Excel
+
+The CLICAPP product code is in private repositories. I am happy to walk through it in an interview.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/luizcesarcosta)
